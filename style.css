@@ -1,0 +1,88 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #eef2f6;
+  color: #1e293b;
+  padding: 30px 15px;
+  margin: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #0f172a;
+  text-align: center;
+  background-color: #e0f2fe;
+  padding: 15px;
+  border-radius: 10px;
+  border-right: 6px solid #0284c7;
+}
+
+.section {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08);
+  border-top: 4px solid #0284c7;
+}
+
+h3 {
+  color: #0369a1;
+  margin-top: 0;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  padding: 12px 10px;
+  border-bottom: 1px solid #e2e8f0;
+  transition: background-color 0.2s;
+}
+
+li:hover {
+  background-color: #f8fafc;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+#failed-students {
+  border-top-color: #e11d48;
+}
+
+#failed-students h3 {
+  color: #be123c;
+}
+
+#failed-names {
+  font-weight: bold;
+  color: #e11d48;
+  font-size: 1.1em;
+}
+
+#after-rafa-section {
+  border-top-color: #0d9488;
+}
+
+#after-rafa-section h3 {
+  color: #0f766e;
+}
+
+#avg-section {
+  background-color: #0f172a;
+  border-top: none;
+  text-align: center;
+}
+
+#final-avg-text {
+  color: #38bdf8;
+  margin: 0;
+}

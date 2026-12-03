@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نظام إدارة الطلاب</title>
+  <!-- ربط ملف التنسيق الخارجي -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>نظام إدارة الطلاب</h1>
+    
+    <div class="section" id="all-students">
+      <h3>===== تقرير جميع الطلاب =====</h3>
+      <ul id="all-list"></ul>
+    </div>
+
+    <div class="section" id="failed-students">
+      <h3>===== المتعثرون (40-49) =====</h3>
+      <p id="failed-names"></p>
+    </div>
+
+    <div class="section" id="after-rafa-section">
+      <h3>===== بعد الرأفة =====</h3>
+      <ul id="rafa-list"></ul>
+    </div>
+
+    <div class="section" id="avg-section">
+      <h3 id="final-avg-text"></h3>
+    </div>
+  </div>
+
+  <!-- ربط ملف الجافاسكريبت الخارجي -->
+  <script src="script.js"></script>
+</body>
+</html>
